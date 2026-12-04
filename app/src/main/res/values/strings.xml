@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistente Autónomo</string>
+    <string name="accessibility_service_label">Asistente Autónomo (Control de Pantalla)</string>
+    <string name="accessibility_service_description">Permite al asistente leer la pantalla, capturar capturas de pantalla, tocar elementos, deslizar y escribir texto de forma autónoma.</string>
+</resources>
